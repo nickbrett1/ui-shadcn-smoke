@@ -19,6 +19,9 @@ This project uses the house design system through the `@nb` shadcn registry.
 
   A token sheet pasted into the project is the drift this capability exists to
   stop.
+- **`src/routes/+layout.svelte` imports `src/app.css`.** SvelteKit imports no
+  stylesheet by itself: remove that line and the app loses every token and all
+  of Tailwind at once, silently, while still building.
 - **`--overwrite` is required, and `--yes` is not a substitute.** `add` asks a
   second question - "Updates to your src/app.css are required. Existing CSS
   variables may be overwritten. Continue?" - that `--yes` does not answer. Run
