@@ -13,7 +13,7 @@ This project includes the following capabilities:
 - **Docker**: Adds Docker support for containerised builds and tooling.
 - **Node.js DevContainer**: Sets up a VS Code DevContainer with Node.js environment.
 - **SvelteKit**: Initializes a SvelteKit project with Svelte 5.
-- **shadcn-svelte Design System**: Installs Tailwind and the shadcn-svelte base, writes components.json with the house @nb registry pre-configured and pinned, and leaves the theme install one command away so a new Svelte project is styled by the design system rather than by hand.
+- **shadcn-svelte Design System**: Installs Tailwind and the shadcn-svelte base, writes a components.json the Svelte CLI actually reads, and documents the one command that installs the house @nb theme, so a new Svelte project is styled by the design system rather than by hand.
 
 ## Setup
 
