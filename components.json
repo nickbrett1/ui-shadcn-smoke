@@ -1,0 +1,27 @@
+{
+  "$schema": "https://shadcn-svelte.com/schema.json",
+  "style": "new-york",
+  "tailwind": {
+    "css": "src/app.css",
+    "baseColor": "slate"
+  },
+  "aliases": {
+    "components": "$lib/components",
+    "utils": "$lib/utils",
+    "ui": "$lib/components/ui",
+    "hooks": "$lib/hooks",
+    "lib": "$lib"
+  },
+  "typescript": true,
+  "registries": {
+    "@nb": {
+      "url": "http://ryzen:3012/r/{name}.json",
+      "headers": {
+        "Authorization": "Bearer ${NB_REGISTRY_TOKEN}"
+      },
+      "params": {
+        "version": "1.2.0"
+      }
+    }
+  }
+}
